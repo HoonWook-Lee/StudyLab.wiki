@@ -31,7 +31,7 @@ StudyLab                         [ 프로젝트의 루트 폴더 ]
 │
 ├── .gitignore                   [ Git push 제한 설정 파일 ]
 │
-└── studylab                     [ StudyLab 관리 폴더 ]
+└── StudyLab                     [ StudyLab 관리 폴더 ]
     │
     ├── config                   [ 프로젝트를 구성하는 핵심 파일 관리 폴더 ]
     │   ├── __init__.py          [ 해당 폴더가 파이썬 모듈로 작동이 가능하도록 하는 파일 ]
