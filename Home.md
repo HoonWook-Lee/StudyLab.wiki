@@ -149,7 +149,7 @@ StudyLab                         [ 프로젝트의 루트 폴더 ]
 │   │
 │   └── requirements.txt         [ 파이썬 종속성 관리 txt 파일 ]
 │
-└── studylab
+└── StudyLab                     [ StudyLab 메인 관리 폴더 ]
     │
     ├── Dockerfile               [ 컨테이너 내부 환경 정의 파일 ]
     │
